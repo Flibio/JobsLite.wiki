@@ -1,1 +1,1 @@
-**Current JobsLite Revision: ** v1.0.0
+**Current JobsLite Revision:** v1.0.0
