@@ -10,6 +10,7 @@ As you progress through the ranks of JobsLite, you start to get more currency an
 
 | Level | Currency & Exp Reward | Experience Required | Actions Required |
 |-------|-----------------------|---------------------|------------------|
+| 0     | 2                     | 0                   | 0                |
 | 1     | 3                     | 98                  | 37               |
 | 2     | 3                     | 301                 | 88               |
 | 3     | 4                     | 715                 | 169              |
