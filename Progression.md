@@ -1,8 +1,12 @@
-As you progress through the ranks of JobsLite, you start to get more currency and experience for every task you do as a worker. However, the experience required to level up also increases. The current max-level is 15. The following chart shows how much experience is required to get to a new level. Coming out soon will be the ability to set the progression equations and max-level for yourself, on a per-job basis.
+As you progress through the ranks of JobsLite, you start to get more currency and experience for every task you do as a worker. However, the experience required to level up also increases. The current max-level is 15. The following chart shows how much experience is required to get to a new level. Coming out soon will be the ability to set the progression equations and max-level, on a per-job basis.
 
 ***
 
-**NOTICE:** _These are based on a $2 currency and 2 experience reward. The currency and experience rewards can be adjusted independently for each block broken and block placed._
+**Reward Equation:** `startingPoint+((currentLevel^1.1)/1.5)`
+
+**Exp Required Equation:** `50+((currentLevel*5)^2.4)`
+
+**NOTICE:** _These are based on a $2 currency and 2 experience starting point. The currency and experience rewards can be adjusted independently for each block broken and block placed._
 
 | Level | Currency & Exp Reward | Experience Required | Actions Required |
 |-------|-----------------------|---------------------|------------------|
