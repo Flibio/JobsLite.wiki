@@ -1,29 +1,29 @@
-As you progress through the ranks of JobsLite, you start to get more currency and experience for every task you do as a worker. However, the experience required to level up also increases. The current max-level is 15. The following chart shows how much experience is required to get to a new level. Coming out soon will be the ability to set the progression equations and max-level, on a per-job basis.
+As you progress through the ranks of JobsLite, you start to get more currency and experience for every task you do as a worker. However, the experience required to level up also increases. The current max-level is 100. The following chart shows how much experience is required to get to a new level. Coming out soon will be the ability to set the progression equations and max-level, on a per-job basis.
 
 ***
 
-**Reward Equation:** `startingPoint+((currentLevel^1.1)/1.5)`
+**Reward Equation:** `startingPoint*((1.048)^(currentLevel-1))`
 
-**Exp Required Equation:** `50+((currentLevel*5)^2.4)`
+**Exp Required Equation:** `100*((1.12)^((currentLevel-1)*1.88))`
 
-**NOTICE:** _These are based on a $2 currency and 2 experience starting point. The currency and experience rewards can be adjusted independently for each block broken and block placed._
+**NOTICE:** _These are based on a $5 currency and 5 experience starting point. The currency and experience rewards can be adjusted independently for each block broken and block placed._
 
 | Level | Currency & Exp Reward | Experience Required | Actions Required |
 |-------|-----------------------|---------------------|------------------|
-| 0     | 2                     | 0                   | 0                |
-| 1     | 3                     | 98                  | 37               |
-| 2     | 3                     | 301                 | 88               |
-| 3     | 4                     | 715                 | 169              |
-| 4     | 5                     | 1376                | 272              |
-| 5     | 6                     | 2315                | 391              |
-| 6     | 7                     | 3558                | 524              |
-| 7     | 8                     | 5129                | 669              |
-| 8     | 9                     | 7048                | 823              |
-| 9     | 9                     | 9333                | 985              |
-| 10    | 10                    | 12,004              | 1155             |
-| 11    | 11                    | 15,077              | 1332             |
-| 12    | 12                    | 18,567              | 1515             |
-| 13    | 13                    | 22,488              | 1704             |
-| 14    | 14                    | 26,856              | 1898             |
-| 15    | 15                    | 31,683              | 2097             |
-|       |                       | 156,548 Total       | 13,657 Total     |
+| 0     | 5                     | 0                   | 0                |
+| 1     | 5                     | 100                 | 20               |
+| 2     | 5                     | 124                 | 24               |
+| 3     | 5                     | 153                 | 28               |
+| 4     | 6                     | 189                 | 33               |
+| 5     | 6                     | 234                 | 39               |
+| 6     | 6                     | 290                 | 46               |
+| 7     | 7                     | 359                 | 54               |
+| 8     | 7                     | 444                 | 64               |
+| 9     | 7                     | 550                 | 76               |
+| 10    | 8                     | 680                 | 89               |
+| 11    | 8                     | 842                 | 105              |
+| 12    | 8                     | 1042                | 124              |
+| 13    | 9                     | 1289                | 147              |
+| 14    | 9                     | 1595                | 173              |
+| 15    | 10                    | 1974                | 205              |
+|       |                       | 9868 Total          | 1227 Total       |
