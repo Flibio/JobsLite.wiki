@@ -1,4 +1,4 @@
-As you progress through the ranks of JobsLite, you start to get more currency and experience for every task you do as a worker. However, the experience required to level up also increases. The current max-level is 100. The following chart shows how much experience is required to get to a new level. Coming out soon will be the ability to set the progression equations and max-level, on a per-job basis.
+As you progress through the ranks of JobsLite, you start to get more currency and experience for every task you do as a worker. However, the experience required to level up also increases. The following chart shows how much experience is required to get to a new level. The ability to edit equations will be added in a future update.
 
 ***
 

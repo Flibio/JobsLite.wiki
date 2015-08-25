@@ -4,8 +4,6 @@
 
 [**Configuration**](https://github.com/Flibio/JobsLite/wiki/Configuration)
 
-[**Job Management**](https://github.com/Flibio/JobsLite/wiki/https://github.com/Flibio/JobsLite/wiki/Creating-&-Editing-Jobs)
-
 [**Progression**](https://github.com/Flibio/JobsLite/wiki/Progression)
 
 [**Plugin Metrics**](https://github.com/Flibio/JobsLite/wiki/PluginMetrics)
@@ -15,8 +13,8 @@
 
 ###Other Links
 
-[**Sponge**]()
+[**Sponge**](https://forums.spongepowered.org/t/jobs-jobslite-v1-0-0/9067)
 
 [**Bugs & Feature Suggestions**](https://github.com/Flibio/JobsLite/issues)
 
-[**Donations**](https://www.patreon.com/Flibio?ty=h)
+[**Donations**](http://flibio.weebly.com/support-me.html)

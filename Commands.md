@@ -10,7 +10,7 @@ Commands are essential to using JobsLite. Here is a list of commands and what th
 
 ##Administrative Commands
 
-`/jobs create` **-** Creates a new job,
+`/jobs create` **-** Creates a new job. JobsLite will prompt you with questions to get more information about the job you wish to create.
 
 **Permission:** `jobs.admin.create`
 
