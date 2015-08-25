@@ -42,4 +42,4 @@ Having an issue with JobsLite? Found a bug? View the issue tracker on GitHub [**
 
 ***
 
-If you like my work, and would like to see more of it at a increased rate, please consider [**supporting me!**](http://flibio.weebly.com/support-me.html)
+If you like my work, please consider [**supporting me!**](http://flibio.weebly.com/support-me.html)
