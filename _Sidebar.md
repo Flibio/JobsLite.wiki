@@ -17,4 +17,4 @@
 
 [**Bugs & Feature Suggestions**](https://github.com/Flibio/JobsLite/issues)
 
-[**Donations**](http://flibio.weebly.com/support-me.html)
+[**Support Me**](http://flibio.weebly.com/support-me.html)
