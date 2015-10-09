@@ -14,4 +14,8 @@ Commands are essential to using JobsLite. Here is a list of commands and what th
 
 **Permission:** `jobs.admin.create`
 
+`/jobs set [player name]` **-** Sets a players job. JobsLite will prompt you with a list of jobs.
+
+**Permission:** `jobs.set`
+
 <br>
