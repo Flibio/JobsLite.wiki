@@ -34,7 +34,7 @@ Having an issue with JobsLite? Found a bug? View the issue tracker on GitHub [**
 
 ***
 
-![JobsLite Plugin Metrics](http://i.mcstats.org/JobsLite/Global+Statistics.png)
+![JobsLite Statistics](http://flibio.net/jobslite/stats_img.php)
 
 <br>
 
