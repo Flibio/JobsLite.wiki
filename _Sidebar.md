@@ -6,7 +6,7 @@
 
 [**Progression**](https://github.com/Flibio/JobsLite/wiki/Progression)
 
-[**Plugin Metrics**](https://github.com/Flibio/JobsLite/wiki/PluginMetrics)
+[**Plugin Statistics**](https://github.com/Flibio/JobsLite/wiki/Plugin-Statistics)
 
 [**Update Notifier**](https://github.com/Flibio/JobsLite/wiki/Updates)
 
