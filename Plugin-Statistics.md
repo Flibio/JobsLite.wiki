@@ -1,4 +1,4 @@
 #Plugin Statistics
-EconomyLite utilizes [Statslite](https://github.com/Minecrell/statslite) to track plugin usage. The data can be viewed [here](http://mcstats.org/plugin/EconomyLite).
+JobsLite utilizes [Statslite](https://github.com/Minecrell/statslite) to track plugin usage. The data can be viewed [here](http://mcstats.org/plugin/EconomyLite).
 
-![EconomyLite Statistics](http://flibio.net/economylite/stats_img.php)
+![JobsLite Statistics](http://flibio.net/jobslite/stats_img.php)
