@@ -16,6 +16,12 @@ Commands are essential to using JobsLite. Here is a list of commands and what th
 
 <br>
 
+`/jobs delete` **-** Deletes a job. JobsLite will prompt you with questions to get more information about the job you wish to delete.
+
+**Permission:** `jobs.delete`
+
+<br>
+
 `/jobs set [player name]` **-** Sets a players job. JobsLite will prompt you with a list of jobs.
 
 **Permission:** `jobs.set`
