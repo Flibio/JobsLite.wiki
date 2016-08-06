@@ -8,6 +8,18 @@ Commands are essential to using JobsLite. Here is a list of commands and what th
 
 <br>
 
+`/jobs info` **-** Displays info regarding a player's current job.
+
+**Permission:** `jobs.info`
+
+<br>
+
+`/jobs leave` **-** Allows a player to leave their current job.
+
+**Permission:** `jobs.leave`
+
+<br>
+
 ##Administrative Commands
 
 `/jobs create` **-** Creates a new job. JobsLite will prompt you with questions to guide you through the job creation process.
