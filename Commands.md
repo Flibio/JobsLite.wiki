@@ -2,21 +2,27 @@ Commands are essential to using JobsLite. Here is a list of commands and what th
 
 ##Job Commands
 
+`/jobs` **-** The base JobsLite command.
+
+**Permission:** `jobs.user.command`
+
+<br>
+
 `/jobs join` **-** Joins a job. This command will display a list of all available jobs to join.
 
-**Permission:** `jobs.join`
+**Permission:** `jobs.user.join`
 
 <br>
 
 `/jobs info` **-** Displays info regarding a player's current job.
 
-**Permission:** `jobs.info`
+**Permission:** `jobs.user.info`
 
 <br>
 
 `/jobs leave` **-** Allows a player to leave their current job.
 
-**Permission:** `jobs.leave`
+**Permission:** `jobs.user.leave`
 
 <br>
 
